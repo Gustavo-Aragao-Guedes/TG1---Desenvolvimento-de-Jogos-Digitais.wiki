@@ -9,7 +9,7 @@ O software que será desenvolvido é de uma loja online brasileira que vende jog
 
 **2. RAZÃO PARA A DEMANDA:**
 
-Falta de lojas que focam exclusivamente em jogos independentes aqui no Brasil.
+Falta de um espaço para divulgação e venda de jogos independentes brasileiros.
 
 **3. DESCRIÇÃO SUCINTA:**
 
@@ -36,16 +36,14 @@ Promoções também ocorrerão ocasionalmente.
 
 **7. CRITÉRIOS DE QUALIDADE:**
 
-* História, personagens e construção de mundo bem desenvolvida, com coesão e consistência (minimização de furos de roteiro, bons designs, etc.).
-* Mecânicas criativas e com boa execução.
-* Gráficos estilizados e polidos.
-* FPS e resolução estáveis.
-* Músicas e efeitos sonoros bem compostos.
+* Site da loja ter boa interface com uma navegabilidade rápida.
+* Curadoria eficiente e eficaz.
+* Taxas justas.
+* Permitir diversas formas de pagamento e uma política de reembolso.
+* Ter um banco de dados com alta segurança.
 
 **8. RISCOS:**
 
-* Jogo não ter boas vendas, resultando em prejuízos financeiros em relação ao dinheiro gasto no desenvolvimento e marketing do jogo.
-* Estúdio/empresa de desenvolvimento ir a falência caso os prejuízos financeiros sejam muito grandes.
-* Dificuldades em criar futuros jogos caso o lucro do jogo anterior seja muito baixo.
-* Publisher sabotar os recursos no desenvolvimento ou lançamento do jogo.
-* Alto piratiamento do jogo, caso medidas prévias não sejam tomadas antes do lançamento.
+* Loja fracassar devido a inabilidade de atrair desenvolvedores e ou clientes.
+* Loja não conseguir competir com outras já estabelecidas e populares devido a baixa visibilidade e preços não atrativos.
+* Loja sofrer ataques de hackers e não estar preparada para lidar com eles.
