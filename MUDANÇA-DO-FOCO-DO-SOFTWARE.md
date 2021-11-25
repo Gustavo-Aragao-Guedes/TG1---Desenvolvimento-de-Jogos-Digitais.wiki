@@ -1,1 +1,3 @@
 Professor, após ver suas sugestões e o conteúdo dos projetos que fiz, decidi alterar o foco dos projetos para que eles sejam sobre uma loja online que vende jogos independentes ao invés do foco anterior que era de sobre uma desenvolvedora de jogos, que acabei misturando com o tema de ser um jogo próprio.
+
+O principal projeto afetado com essa mudança foi o TG1 - Definição de demanda de desenvolvimento.
